@@ -8,7 +8,7 @@ const Footer = () => {
       role="contentinfo"
     >
       {/* Left Section */}
-      <span className="block text-sm text-body text-center sm:w-full md:max-w-sm md:text-left lg:max-w-fit">
+      {/* <span className="block text-sm text-body text-center sm:w-full md:max-w-sm md:text-left lg:max-w-fit">
         All Rights Reserved © {new Date().getFullYear()} Designed and Developed
         by{" "}
         <a
@@ -20,7 +20,7 @@ const Footer = () => {
         >
           Nimit Technologies Private Limited
         </a>
-      </span>
+      </span> */}
 
       {/* Right Section */}
       <ul
